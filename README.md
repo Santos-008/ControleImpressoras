@@ -4,7 +4,7 @@ Aplicativo desktop para cadastrar impressoras por IP, consultar modelo, número 
 
 ## Usar no Windows
 
-1. Baixe `Controle-Impressoras-Publico.exe` na seção **Releases**, quando disponível, e coloque-o em uma pasta em que você possa salvar arquivos.
+1. Baixe `Controle-Impressoras-Publico.exe` na seção **Releases** e coloque-o em uma pasta em que você possa salvar arquivos.
 2. Conecte o computador à rede que alcança as impressoras. A coleta requer SNMP v2c habilitado no equipamento e acesso à porta UDP 161.
 3. Abra o app, informe o IPv4 da impressora e, se quiser, um nome. Clique em **Cadastrar / atualizar**.
 4. Use **Coletar** para a impressora selecionada ou **Coletar todas** para gerar um relatório consolidado.
